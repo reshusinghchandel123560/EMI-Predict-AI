@@ -1,0 +1,5 @@
+Model: xgboost
+MAE: 350.6922
+RMSE: 843.2398
+R2: 0.9880
+MAPE: 11.9987%

@@ -1,0 +1,5 @@
+Model: random_forest
+MAE: 306.3634
+RMSE: 991.2120
+R2: 0.9834
+MAPE: 6.6846%

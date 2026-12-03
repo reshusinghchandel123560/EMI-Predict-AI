@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# MLflow local/generated tracking
+mlruns/
+mlflow.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Python cache
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.log
+# Large datasets - keep locally, don't upload
+data/engineered_EMI_dataset.csv
+# Large Random Forest models
+models/classification/random_forest.joblib
+models/regression/random_forest.joblib
