@@ -329,4 +329,4 @@ Streamlit Cloud
 Public EMIPredict AI Application
 
 
-Author : Mansi - EMI Predict project 
+Author : Reshu - EMI Predict project 
